@@ -1,0 +1,6 @@
+rect  d: 27 instances, least worst-case error 0.0267 (recomputed 0.0267), median 0.0244
+rect  q: 27 instances, least worst-case error 0.0101 (recomputed 0.0101), median 0.0085
+tilt  d: 27 instances, least worst-case error 0.1130 (recomputed 0.1130), median 0.0909
+tilt  q: 27 instances, least worst-case error 0.0390 (recomputed 0.0390), median 0.0348
+both  d: 54 instances, least worst-case error 0.2617 (recomputed 0.2617), median 0.1637
+both  q: 54 instances, least worst-case error 0.0821 (recomputed 0.0821), median 0.0397

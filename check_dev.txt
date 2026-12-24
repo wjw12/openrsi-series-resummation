@@ -1,0 +1,12 @@
+tilt -0.1 8.0 0.8 second circle: largest change of c_k 6^k relative to the largest term {'d': 1.5e-09, 'q': 1.3e-09, 's': 3.9e-09}
+   U = 0.2, series / exact - 1: {'d': 1.1e-09, 'q': 1.3e-10, 's': -3.1e-09}
+   d: c0 - bubble 8.0e-15, c1 + (vertex)^2 4.1e-15
+   q: c0 - bubble -2.1e-16, c1 + (vertex)^2 1.9e-16
+tilt -0.2 8.0 0.875 second circle: largest change of c_k 6^k relative to the largest term {'d': 1.7e-10, 'q': 7.4e-11, 's': 2.1e-11}
+   U = 0.2, series / exact - 1: {'d': 1.4e-09, 'q': 1.5e-10, 's': -7.8e-09}
+   d: c0 - bubble 1.1e-15, c1 + (vertex)^2 1.7e-15
+   q: c0 - bubble 6.9e-17, c1 + (vertex)^2 1.4e-16
+rect -0.3 8.0 0.95 second circle: largest change of c_k 6^k relative to the largest term {'d': 6.5e-07, 'q': 1.9e-07, 's': 1.7e-07}
+   U = 0.2, series / exact - 1: {'d': 8.6e-13, 'q': 3.4e-13, 's': 1.4e-13}
+   d: c0 - bubble -1.1e-14, c1 + (vertex)^2 8.1e-15
+   q: c0 - bubble -5.3e-16, c1 + (vertex)^2 8.0e-16

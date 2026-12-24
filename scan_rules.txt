@@ -1,0 +1,17 @@
+918 rules; instances within 20%, best by the smallest share over the six sets
+sets: rect dev, tilt dev, rect fresh, tilt fresh, rect aniso, tilt aniso, sizes [27, 27, 12, 12, 12, 12]
+both responses
+   [17, 7, 8, 2, 7, 3] differential [-1,3,6] of 1/f
+   [17, 7, 8, 2, 6, 3] differential [-1,3,6] of f
+   [25, 3, 12, 4, 12, 1] Pade [3/5] of f
+   [25, 3, 12, 4, 12, 1] Pade [5/3] of 1/f
+d alone
+   [11, 6, 6, 4, 4, 4] Pade [2/4] of f
+   [11, 6, 6, 4, 4, 4] Pade [4/2] of 1/f
+   [25, 7, 11, 2, 12, 2] differential [3,3,2] of f
+   [22, 7, 8, 3, 12, 2] common denominator [5/6] of d,mu
+q alone
+   [27, 24, 12, 11, 11, 8] differential [1,3,4] of 1/f
+   [26, 24, 12, 11, 11, 8] differential [1,3,4] of f
+   [26, 24, 12, 11, 11, 8] differential [1,3,4] of log f
+   [26, 24, 12, 11, 11, 8] differential [3,1,4] of log f

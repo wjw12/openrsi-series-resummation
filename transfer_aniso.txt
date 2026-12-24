@@ -1,0 +1,45 @@
+a c0, fitted a
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q 12)   within 3%:  0   median error     1.67   worst     1.96   with 1% noise:   0%
+  tilt -> rect                     within 20%:  0 of 12 (d  0, q 12)   within 3%:  0   median error    0.508   worst    0.559   with 1% noise:   0%
+c0 / (1 + a U), fitted a
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q 12)   within 3%:  0   median error     1.65   worst     1.95   with 1% noise:   0%
+  tilt -> rect                     within 20%:  0 of 12 (d  0, q 12)   within 3%:  0   median error    0.508   worst    0.558   with 1% noise:   0%
+linear, no penalty
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q  2)   within 3%:  0   median error     4.55   worst      158   with 1% noise:   1%
+  tilt -> rect                     within 20%:  0 of 12 (d  0, q 11)   within 3%:  0   median error    0.349   worst    0.396   with 1% noise:   0%
+linear, penalty 1e-4
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q  1)   within 3%:  0   median error     3.99   worst      155   with 1% noise:   1%
+  tilt -> rect                     within 20%:  0 of 12 (d  0, q 11)   within 3%:  0   median error    0.342   worst     0.39   with 1% noise:   2%
+linear, penalty 1e-2
+  rect -> tilt                     within 20%:  2 of 12 (d  2, q  4)   within 3%:  0   median error     1.08   worst     30.2   with 1% noise:  15%
+  tilt -> rect                     within 20%:  0 of 12 (d  0, q  2)   within 3%:  0   median error    0.369   worst    0.415   with 1% noise:   0%
+linear, penalty 0.1
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q 11)   within 3%:  0   median error     1.29   worst      2.2   with 1% noise:   0%
+  tilt -> rect                     within 20%:  0 of 12 (d  0, q 11)   within 3%:  0   median error    0.513   worst    0.557   with 1% noise:   0%
+imaginary cuts, fitted a
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q  3)   within 3%:  0   median error     4.65   worst      211   with 1% noise:   0%
+  tilt -> rect                     within 20%:  0 of 12 (d  0, q 11)   within 3%:  0   median error    0.505   worst    0.682   with 1% noise:   0%
+negative cut, fitted a
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q  0)   within 3%:  0   median error     7.25   worst     18.7   with 1% noise:   0%
+  tilt -> rect                     within 20%:  3 of 12 (d  3, q 11)   within 3%:  0   median error    0.279   worst    0.551   with 1% noise:  25%
+Euler, fitted a
+  rect -> tilt                     within 20%:  0 of 12 (d  1, q  2)   within 3%:  0   median error     2.03   worst       50   with 1% noise:   0%
+  tilt -> rect                     within 20%:  1 of 12 (d  1, q 12)   within 3%:  0   median error    0.402   worst    0.603   with 1% noise:   8%
+Pade 4/6 (no calibration)
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q  7)   within 3%:  0   median error    0.481   worst     3.38   with 1% noise:   1%
+  tilt -> rect                     within 20%: 12 of 12 (d 12, q 12)   within 3%:  0   median error   0.0666   worst    0.156   with 1% noise:  97%
+Pade 4/5 (no calibration)
+  rect -> tilt                     within 20%:  0 of 12 (d  1, q  2)   within 3%:  0   median error     1.16   worst     2.71   with 1% noise:   0%
+  tilt -> rect                     within 20%:  5 of 12 (d  5, q 10)   within 3%:  1   median error    0.222   worst     11.2   with 1% noise:  45%
+Pade 3/4 (no calibration)
+  rect -> tilt                     within 20%:  0 of 12 (d  1, q  2)   within 3%:  0   median error     0.86   worst     19.5   with 1% noise:   0%
+  tilt -> rect                     within 20%: 12 of 12 (d 12, q 12)   within 3%:  2   median error   0.0739   worst     0.16   with 1% noise: 100%
+Pade 5/5 (no calibration)
+  rect -> tilt                     within 20%:  0 of 12 (d  0, q  2)   within 3%:  0   median error     1.57   worst      5.2   with 1% noise:   0%
+  tilt -> rect                     within 20%:  4 of 12 (d  4, q 12)   within 3%:  0   median error    0.264   worst    0.624   with 1% noise:  38%
+median of Pade types (no calibration)
+  rect -> tilt                     within 20%:  1 of 12 (d  4, q  3)   within 3%:  0   median error    0.437   worst      1.3   with 1% noise:   9%
+  tilt -> rect                     within 20%:  9 of 12 (d  9, q 12)   within 3%:  1   median error   0.0822   worst    0.307   with 1% noise:  75%
+quadratic 2,3,4 (no calibration)
+  rect -> tilt                     within 20%:  1 of 12 (d  1, q  8)   within 3%:  0   median error    0.645   worst     1.98   with 1% noise:  10%
+  tilt -> rect                     within 20%:  9 of 12 (d  9, q 12)   within 3%:  4   median error   0.0456   worst      1.1   with 1% noise:  75%

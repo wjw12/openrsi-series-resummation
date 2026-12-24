@@ -1,0 +1,2 @@
+rect: branch point U = 0.136340+2.020749j, residual 1e-13;  'd' at U = 6, relative error of Pade [4/4] -0.0651, [5/5] -0.0708
+tilt: branch point U = -0.146081+1.031281j, residual 4e-13;  'd' at U = 6, relative error of Pade [4/4] -1.7895, [5/5] -1.7802

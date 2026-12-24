@@ -1,0 +1,19 @@
+nearest root, orders to 10, dev, rect: 1.60 to 3.65, median 2.37
+nearest root, orders to 10, dev, tilt: 0.94 to 2.35, median 1.36
+instances within 20%: both (d, q)
+map from the common denominator, orders to 6, rect -> tilt, factor 0.30:  dev 2 of 27 (2, 21)  fresh 0 of 12 (0, 9)  aniso 0 of 12 (3, 4)
+map from the common denominator, orders to 6, tilt -> rect, factor 0.41:  dev 13 of 27 (13, 22)  fresh 4 of 12 (4, 10)  aniso 8 of 12 (8, 11)
+    best factor for rect itself, dev: 21 of 27
+    best factor for tilt itself, dev: 2 of 27
+map from the common denominator, orders to 10, rect -> tilt, factor 0.67:  dev 2 of 27 (2, 25)  fresh 1 of 12 (1, 10)  aniso 0 of 12 (0, 2)
+map from the common denominator, orders to 10, tilt -> rect, factor 0.60:  dev 26 of 27 (26, 27)  fresh 12 of 12 (12, 12)  aniso 11 of 12 (11, 12)
+    best factor for rect itself, dev: 26 of 27
+    best factor for tilt itself, dev: 5 of 27
+the same for log(response/c_0), orders to 6, rect -> tilt, factor 0.30:  dev 3 of 27 (4, 21)  fresh 1 of 12 (1, 9)  aniso 1 of 12 (1, 5)
+the same for log(response/c_0), orders to 6, tilt -> rect, factor 0.41:  dev 17 of 27 (18, 23)  fresh 8 of 12 (8, 10)  aniso 10 of 12 (10, 11)
+    best factor for rect itself, dev: 21 of 27
+    best factor for tilt itself, dev: 6 of 27
+the same for log(response/c_0), orders to 10, rect -> tilt, factor 0.74:  dev 4 of 27 (4, 24)  fresh 1 of 12 (1, 10)  aniso 1 of 12 (2, 8)
+the same for log(response/c_0), orders to 10, tilt -> rect, factor 0.30:  dev 0 of 27 (0, 10)  fresh 0 of 12 (0, 2)  aniso 0 of 12 (0, 8)
+    best factor for rect itself, dev: 27 of 27
+    best factor for tilt itself, dev: 7 of 27

@@ -1,0 +1,1 @@
+inside 20%: {'tilt': '24 of 27', 'rect': '24 of 27'}  lower bound on the misses of the worse cluster: 3.00

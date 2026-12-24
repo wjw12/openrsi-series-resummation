@@ -1,0 +1,42 @@
+54 instances; an instance counts by its worse channel
+truncated                          within 20%:  0 of 54 (d  0, q  0)   within 3%:  0   median error 1.81e+04   worst 3.81e+07   with 1% noise:   0%
+Pade 5/5                           within 20%: 16 of 54 (d 17, q 41)   within 3%:  0   median error    0.528   worst     6.85   with 1% noise:  24%
+Pade 4/5                           within 20%: 22 of 54 (d 22, q 42)   within 3%:  2   median error    0.313   worst     8.42   with 1% noise:  36%
+Pade 5/4                           within 20%: 19 of 54 (d 21, q 39)   within 3%:  0   median error    0.402   worst     14.6   with 1% noise:  26%
+Pade 4/4                           within 20%: 17 of 54 (d 18, q 46)   within 3%:  2   median error     0.33   worst     6.64   with 1% noise:  32%
+Pade 3/6                           within 20%: 19 of 54 (d 23, q 24)   within 3%:  0   median error     0.43   worst      101   with 1% noise:  33%
+Pade 4/6                           within 20%: 29 of 54 (d 30, q 44)   within 3%:  3   median error    0.135   worst       16   with 1% noise:  50%
+Pade 3/7                           within 20%: 10 of 54 (d 12, q 24)   within 3%:  0   median error    0.782   worst      887   with 1% noise:  17%
+Pade 6/4                           within 20%:  9 of 54 (d 11, q 39)   within 3%:  1   median error     1.09   worst 5.45e+03   with 1% noise:  18%
+Pade 0/2                           within 20%: 19 of 54 (d 23, q 33)   within 3%:  1   median error    0.323   worst     23.1   with 1% noise:  35%
+Pade 1/2                           within 20%: 19 of 54 (d 20, q 46)   within 3%:  2   median error    0.292   worst     17.1   with 1% noise:  38%
+Pade 2/2                           within 20%: 11 of 54 (d 11, q 33)   within 3%:  1   median error    0.635   worst     45.7   with 1% noise:  20%
+Pade 2/3                           within 20%:  8 of 54 (d  8, q 46)   within 3%:  0   median error    0.723   worst     41.4   with 1% noise:  18%
+Pade 3/3                           within 20%:  3 of 54 (d  5, q 20)   within 3%:  0   median error     1.25   worst     22.4   with 1% noise:   7%
+Pade 3/4                           within 20%: 30 of 54 (d 30, q 53)   within 3%: 15   median error    0.107   worst     1.09   with 1% noise:  55%
+median of Pade types               within 20%: 27 of 54 (d 27, q 50)   within 3%:  2   median error    0.203   worst     5.92   with 1% noise:  47%
+quadratic 2,3,4                    within 20%: 36 of 54 (d 36, q 53)   within 3%: 12   median error   0.0835   worst     3.67   with 1% noise:  61%
+quadratic 3,3,3                    within 20%: 13 of 54 (d 14, q 46)   within 3%:  1   median error    0.504   worst     12.9   with 1% noise:  26%
+quadratic 2,3,3                    within 20%: 17 of 54 (d 18, q 47)   within 3%:  5   median error     0.49   worst     16.2   with 1% noise:  31%
+quadratic 1,2,3                    within 20%: 22 of 54 (d 23, q 50)   within 3%:  3   median error    0.258   worst     3.79   with 1% noise:  41%
+imaginary cuts a=1                 within 20%: 27 of 54 (d 27, q 44)   within 3%:  0   median error    0.241   worst     47.8   with 1% noise:  48%
+imaginary cuts a=1.5               within 20%: 24 of 54 (d 24, q 35)   within 3%:  0   median error    0.536   worst 1.37e+03   with 1% noise:  41%
+imaginary cuts a=2                 within 20%: 12 of 54 (d 12, q 27)   within 3%:  0   median error      2.3   worst 1.56e+04   with 1% noise:  22%
+imaginary cuts a=3                 within 20%:  6 of 54 (d  6, q 11)   within 3%:  1   median error     40.5   worst 2.54e+05   with 1% noise:  10%
+imaginary cuts a=5                 within 20%:  0 of 54 (d  1, q  1)   within 3%:  0   median error 1.05e+03   worst 2.99e+06   with 1% noise:   0%
+imaginary cuts a=8                 within 20%:  0 of 54 (d  1, q  1)   within 3%:  0   median error 4.92e+03   worst 1.14e+07   with 1% noise:   0%
+imaginary cuts, least sensitive a  within 20%: 14 of 54 (d 17, q 39)   within 3%:  0   median error     1.56   worst 2.98e+06   with 1% noise:  23%
+negative cut a=1                   within 20%:  8 of 54 (d  9, q 20)   within 3%:  0   median error     3.32   worst      454   with 1% noise:  14%
+negative cut a=1.5                 within 20%:  4 of 54 (d  4, q 19)   within 3%:  1   median error     5.64   worst 2.85e+03   with 1% noise:   8%
+negative cut a=2                   within 20%:  6 of 54 (d  6, q 14)   within 3%:  0   median error     12.4   worst 1.36e+04   with 1% noise:   9%
+negative cut a=3                   within 20%:  3 of 54 (d  4, q  8)   within 3%:  0   median error     53.7   worst 4.74e+04   with 1% noise:   5%
+negative cut a=5                   within 20%:  4 of 54 (d  4, q  5)   within 3%:  0   median error      217   worst 4.94e+05   with 1% noise:   7%
+negative cut a=8                   within 20%:  0 of 54 (d  0, q  1)   within 3%:  0   median error      888   worst 2.06e+06   with 1% noise:   0%
+negative cut, least sensitive a    within 20%:  6 of 54 (d  6, q 27)   within 3%:  1   median error     8.65   worst 4.97e+05   with 1% noise:  10%
+Euler a=1                          within 20%: 15 of 54 (d 15, q 48)   within 3%:  0   median error    0.298   worst     14.8   with 1% noise:  31%
+Euler a=1.5                        within 20%: 25 of 54 (d 25, q 43)   within 3%:  1   median error    0.348   worst       68   with 1% noise:  45%
+Euler a=2                          within 20%: 21 of 54 (d 21, q 35)   within 3%:  2   median error     1.03   worst      113   with 1% noise:  37%
+Euler a=3                          within 20%: 10 of 54 (d 11, q 25)   within 3%:  1   median error     2.65   worst      519   with 1% noise:  19%
+Euler a=5                          within 20%:  7 of 54 (d  7, q 19)   within 3%:  0   median error     9.03   worst 1.21e+04   with 1% noise:  13%
+Euler a=8                          within 20%:  4 of 54 (d  4, q 10)   within 3%:  0   median error     66.4   worst 1.18e+05   with 1% noise:   7%
+Euler, least sensitive a           within 20%: 11 of 54 (d 13, q 49)   within 3%:  0   median error     1.37   worst 7.02e+03   with 1% noise:  18%
