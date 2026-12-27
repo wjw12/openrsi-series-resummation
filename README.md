@@ -68,3 +68,7 @@ Number of instances with **both** pair responses within 20% at $U=6$, in bracket
 **The difficulty is `d` on `tilt`.** `q` is easy: one constant times $c_0$, fitted on the other cluster, brings it within 20% in 97 of the 102 instances. For `d` the same rule never works, Padé [3/4] nearly solves `rect`, and nothing we tried comes near a pass on `tilt`. The quadratic approximant was picked as the best on `tilt` of 91 types, by its scores on `dev.json` (`quadratic_scan.py`).
 
 **Linear rules.** One weight vector for all instances: every truncation and every conformal map, Euler or Borel sum with parameters fixed in advance. Fitted to all 54 instances of `dev.json` at once, at most 24 of 27 on the worse cluster can be brought within 20% for `d` alone (`passcount.py`), and the least worst-case error is 26.2% for `d` and 8.2% for `q` (`linear.py`). On one cluster alone the worst-case errors are 2.7% and 1.0% (`rect`) and 11.3% and 3.9% (`tilt`). So such rules nearly fit both clusters when they see both, and fail on the cluster they have not seen. The programs run in floating point.
+
+## License
+
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
